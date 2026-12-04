@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let kg= Number (prompt("masukkan jumlah kilo"))
+        // let harga=kg*500*10
+        // let diskon= 0.05
+        // let totalhargasetelahdiskon = harga-diskon
+
+        
+        // function hitungharga(kg){
+        //     kg= Number (prompt("masukkan jumlah kilo"))
+        //     let harga=kg*500*10
+        //     let diskon= 0.05
+        //     let totalhargasetelahdiskon = harga-diskon
+        //     let output= `total harga setelah diskon: $ {harga} \n
+        //     total diskon: ${diskon}\n
+        //     total setelah diskon: ${totalhargasetelahdiskon}`
+        //     return output
+        // }
+        // alert (hitungharga())
+
+        // function hargabuah(berat){
+        //     let berat=Number (prompt("masukkan berat"))
+        //     let hargaSD= berat*10*500
+        //     let hargaPD= hargaSD *0.05
+        //     let diskon=hargaSD - hargaPD
+
+        //     return{
+        //         hargasebelumdiskon:hargaSD,
+        //         hargasetelahdiskon:hargaPD,
+        //         diskon:diskon,
+        //     }
+        // }
+        // alert
+
+        // //2
+        // let angka= Number(prompt("masukkan bilangan bulat"))
+        // function hitungAngka(){
+        //     // let angka= Number(prompt("masukkan bilangan bulat"))
+        //     let satuan= angka % 10
+        //     let puluhan= Math.floor((angka % 100) / 10)
+        //     let ratusan= Math.floor ((angka % 1000)/ 100)
+        //     alert (`${ratusan} ${puluhan} ${satuan}`)
+        // }
+        // hitungAngka()
+
+        //3
+        let suhu=Number (prompt("masukkan suhu"))
+        function hitungSuhu (){
+        let celcius= (suhu -32)/ 1.8
+        if (celcius > 300){
+            return`panas`
+        }else if (celcius <250){
+            return `dingin`
+        }else {
+            return `normal`
+        }
+    }
+    alert (hitungSuhu ())
+
+
+   </script>
+</body>
+</html>

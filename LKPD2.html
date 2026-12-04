@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//soal1buduma//
+let nama=prompt ("masukan nama")
+let gaji_pokok= Number (prompt("masukkan gaji pokok"))
+let tunjangan= 0.20*gaji_pokok
+let pajak= 0.15* (gaji_pokok + tunjangan)
+let gaji_bersih = gaji_pokok + tunjangan - pajak
+alert ("================gaji karyawan==============\n" +
+ "nama karyawan" + nama + "\n" +
+ "gaji pokok" + gaji_pokok + "\n" +
+ "tunjangan" + tunjangan + "\n" +
+ "pajak" + pajak + "\n" +
+ "gaji bersih : " + gaji_bersih );
+
+//soal2buduma//
+let jam = Number (prompt("masukan jam"))
+let menit = Number (prompt("masukkan menit")) 
+let detik = Number (prompt("masukkan detik"))
+let total = jam*3600+menit*60+detik
+alert ("===================total detik================\n" +
+"total detik : " + total );
+
+//soal 3 studycase//
+let totaldetik = Number (prompt("masukkan totaldetik"))
+//mencari jam//
+let Jam = Math.floor(totaldetik / 3600);
+let sisa_detik_jam = totaldetik % 3600; //sisanya 1840//
+//sisa menit//
+let Menit = Math.floor(sisa_detik_jam / 60);
+let sisadetikmenit = sisa_detik_jam % 60;
+
+alert ("==========Jam Menit Detik===========\n" +
+"Jam" + Jam + "\n" +
+"Menit" + Menit + "\n" +
+"Detik : " + sisadetikmenit );
+
+    </script>
+    
+</body>
+</html>

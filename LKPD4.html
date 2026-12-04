@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //     //1
+    //     let PABP=Number (prompt("masukkan nilai PABP"))
+    //     let MTK=Number (prompt("masukkan nilai MTK"))
+    //     let DPK=Number (prompt("masukkan nilai DPK"))
+
+    //     function hitungNilai(){
+    //     let ratarata= (PABP+MTK+DPK)/3
+    //     if (ratarata >80 && ratarata <100){
+    //         return "A"
+    //     }else if (ratarata >75 && ratarata <79){
+    //         return "B"
+    //     }else if (ratarata >65 && ratarata <74){
+    //         return "C"
+    //     }else if (ratarata >45 && ratarata <64){
+    //         return "D"
+    //     }else if (ratarata >0 && ratarata <44){
+    //         return "E"
+    //     }else{
+    //         return "K"
+    //     } 
+    // }
+    // alert (hitungNilai())   
+
+//     //2
+//     function kodepegawai() {
+//     let kode= prompt("masukkan no kode pegawai")//22505197803
+//     let golongan= kode.substring (0, 1)
+//     let tanggal= kode.substring (1, 3)
+//     let bulan= kode.substring (3, 5)
+//     let tahun= kode.substring (5, 9)
+//     let kodeidentitas= kode.substring (9, 11)
+
+//     switch (bulan) {
+//         case "01":
+//             bulan = "januari";
+//             break;
+//         case "02":
+//             bulan = "februari";
+//             break;
+//         case "03":
+//             bulan = "maret";
+//             break;
+//         case "04":
+//             bulan = "april";
+//             break;
+//         case "05":
+//             bulan = "mei";
+//             break;
+//         case "06":
+//             bulan = "juni";
+//             break;
+//         case "07":
+//             bulan = "juli";
+//             break;
+//         case "08":
+//             bulan = "agustus";
+//             break;
+//         case "09":
+//             bulan = "september";
+//             break;
+//         case "10":
+//             bulan = "oktober";
+//             break;
+//         case "11":
+//             bulan = "november"
+//             break;
+//         case "12":
+//             bulan = "desember";
+//             break;
+//         default:
+//             bulan = "bulan tidak tersedia";
+//     }
+//     alert ("================kode pagawai==============\n" +
+//     "golongan : " + golongan + "\n" +
+//     "tanggal : " + tanggal + "\n" +
+//     "bulan : " + bulan + "\n" +
+//     "tahun : " + tahun + "\n" +
+//     "kode identitas : " + kodeidentitas );  
+// }
+// kodepegawai();
+
+//3
+
+function perhitunganjam() {
+    let jam = Number(prompt("masukkan jam"))
+    let menit = Number(prompt("masukkan menit"))
+    let detik = Number(prompt("masukkan detik"))
+
+    detik = detik + 1
+    if (detik >= 60) {
+        detik = detik - 60
+        menit = menit + 1
+    }
+    if (menit >= 60) {
+        jam = jam + Math.floor(menit / 60)
+        menit = menit % 60
+    }
+    if (jam >= 24) {
+        jam = jam % 24
+    }
+    if (jam < 10) {
+        jam = "0" + jam
+    }
+    if (menit < 10) {
+        menit = "0" + menit
+    }
+    if (detik < 10) {
+        detik = "0" + detik
+    }
+    alert(jam + ":" + menit + ":" + detik)
+}
+
+perhitunganjam()
+    
+    </script>
+</body>
+</html>
